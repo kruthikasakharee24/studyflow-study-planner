@@ -1,0 +1,5 @@
+# Google AI Studio generation prompt
+
+```text
+Build a polished, responsive study planner web app named StudyFlow. Create a complete runnable single-file app in index.html using plain HTML, CSS, and JavaScript so I can upload it to GitHub. Implement real CRUD: create tasks with required title, subject, due date, priority, and optional notes; read and display all tasks; edit existing tasks; delete with a confirmation; mark tasks complete or pending. Persist tasks in localStorage and restore them on page load. Include search by title or subject, filters for All, Pending, and Completed, sorting by due date, summary counts, and a clear empty state. Seed a few editable sample tasks on first use. Use an accessible, calming, professional visual design, mobile-responsive layout, semantic labels, visible keyboard focus, and form validation. Do not use external APIs, libraries, login, or a backend. Keep the code well organized with brief comments. Ensure every button works. After generating the app, provide a short explanation of the CRUD features and how to run it.
+```
